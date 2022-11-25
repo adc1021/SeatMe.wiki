@@ -6,7 +6,7 @@
 | id              | integer   | not null, primary key     |
 | first_name      | string    | not null                  |
 | last_name       | string    | not null                  |
-| email           | string    | indexed, unique           |
+| email           | string    | not null, indexed, unique |
 | phone_number    | string    | indexed, unique           |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
