@@ -12,7 +12,7 @@
 + User's should be able to create a review for each restaurant they've been to
 + Post should be visible to all users that access that restaurants show page
 + User should be able to change and update posts if they go back and have a different experience at that restaurant 
-+ If a post no long applies, user's can then delete those reviews 
++ If a post no longer applies, user's can then delete those reviews 
 
 ### 4. Search Bar => 1 1/2 day(s): 
 + functioning search bar that will query my API based on the cuisine 
