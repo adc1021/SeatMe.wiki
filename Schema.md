@@ -19,7 +19,7 @@
 + `has_many reviews`
 + `has_many saved_restaurants`
 
-## restaurants 
+## `restaurants` 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -32,4 +32,37 @@
 + index on `name`
 + `has many reservations`
 + `has many reviews` 
+
+## `reviews`
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| id              | integer   | not null, primary key          |
+| user_id         | big_int   | not null, foreign key, indexed |
+| restaurant_id   | big_int   | not null, foreign key, indexed |
+| comment         | text      | not null                       |
+| overall_rating  | int       | not null                       |
+| food_rating     | int       | not null                       |
+| service_rating  | int       | not null                       |
+| ambience_rating | int       | not null                       |
+| created_at      | datetime  | not null                       |
+| updated_at      | datetime  | not null                       |
++ index on `user_id, unique: true`
++ index on `restaurant_id, unique: true`
++ `belongs to restaurant, user`
+
+## `saves`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | big_int   | not null, foreign key, indexed |
+| restaurant_id | big_int   | not null, foreign key, indexed |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
++ index on `user_id, unique: true`
++ index on `restaurant_id, unique: true`
++ `belongs to restaurant, user`
+
+
+
+
 
