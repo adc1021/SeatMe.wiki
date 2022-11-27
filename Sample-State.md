@@ -1,3 +1,57 @@
 ```javascript 
 
-{}
+
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        firstName: "Anthony",
+        lastName: "Chiodi",
+        email: "foodgoblin25@gmail.com",
+        phoneNumber: "718-222-3675",
+        reservations: [23],
+        reviews: [12],
+        saves: [10]
+      }
+    },
+    restaurants: {
+      25: {
+        id: 25,
+        name: "Allred's Restaurant",
+        address: "565 Mountain Village Blvd, Telluride Ski Resort Gondola Station at San Sophia, Mountain Village, CO 81435",
+        description: "Elegant rustic ambiance creates an unique dining experience at 10,551 feet above sea level!",
+        reservations: [200],
+        reviews: [890]
+      }
+    },
+    reviews: {
+      12: {
+        id: 12,
+        comment: "",
+        overallRating: "5",
+        foodRating: "5",
+        serviceRating: "5",
+        ambienceRating: "5",
+        restaurantId: 10,
+        userId: 1,
+      }
+    },
+    saves: {
+        1: {
+           id: 1,
+           restaurantId: 10,
+           userId: 1
+        }
+    }
+  },
+  ui: {
+    modals:  Signin/Signup
+  },
+  errors: {
+    login: ["Invalid Entry. Please try again."],
+    signup: ["the following field(s) cannot be blank: ", "Account already exists with provided email/phone please try again" ],
+    reviews: ["Comment section cannot be blank"]
+  },
+  session: { currentUserId: 1 }
+}
