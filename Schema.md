@@ -40,7 +40,7 @@
 | user_id       | big_int   | not null, foreign key, indexed |
 | restaurant_id | big_int   | not null, foreign key, indexed |
 | date          | datetime  | not null                       |
-| party_size    | integer   |                                |
+| party_size    | integer   | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
