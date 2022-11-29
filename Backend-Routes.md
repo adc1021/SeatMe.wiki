@@ -14,5 +14,9 @@
 
 ### `restaurant`
 + `GET /api/restaurants` - returns data of all restaurants
-+ `GET /api/restaurant` - returns specific restaurant 
++ `GET /api/restaurant/:id` - returns specific restaurant 
+
+### `saves`
++ `POST /api/saves` - save a restaurant on the user's show page
++ `DELETE /api/saves/:id` - delete a restaurant from the user's saved
 
