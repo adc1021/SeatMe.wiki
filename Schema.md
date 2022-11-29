@@ -33,6 +33,17 @@
 + `has many reservations`
 + `has many reviews` 
 
+## `reservations` 
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | big_int   | not null, foreign key, indexed |
+| restaurant_id | big_int   | not null, foreign key, indexed |
+| date          | datetime  | not null                       |
+| party_size    | integer   |                                |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
+
 ## `reviews`
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
