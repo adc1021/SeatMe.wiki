@@ -19,8 +19,10 @@
       25: {
         id: 25,
         name: "Allred's Restaurant",
-        address: "565 Mountain Village Blvd, Telluride Ski Resort Gondola Station at San Sophia, Mountain Village, CO 81435",
-        description: "Elegant rustic ambiance creates an unique dining experience at 10,551 feet above sea level!",
+        address: "565 Mountain Village Blvd, Telluride Ski Resort Gondola Station 
+        at San Sophia, Mountain Village, CO 81435",
+        description: "Elegant rustic ambiance creates an unique dining experience 
+        at 10,551 feet above sea level!",
         reservations: [200],
         reviews: [890]
       }
@@ -34,6 +36,15 @@
         serviceRating: "5",
         ambienceRating: "5",
         restaurantId: 10,
+        userId: 1,
+      }
+    },
+   reservations: {
+      1: {
+        id: 1,
+        date: "21-10-2023T20:00",
+        party_size: 8,
+        restaurantId: 25,
         userId: 1,
       }
     },
