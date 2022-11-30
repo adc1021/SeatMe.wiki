@@ -43,6 +43,9 @@
 | party_size    | integer   | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
++ index on `user_id, unique: true`
++ index on `restaurant_id, unique: true`
++ `belongs to restaurant, user`
 
 ## `reviews`
 | column name     | data type | details                        |
@@ -51,10 +54,10 @@
 | user_id         | big_int   | not null, foreign key, indexed |
 | restaurant_id   | big_int   | not null, foreign key, indexed |
 | comment         | text      | not null                       |
-| overall_rating  | int       | not null                       |
-| food_rating     | int       | not null                       |
-| service_rating  | int       | not null                       |
-| ambience_rating | int       | not null                       |
+| overall_rating  | integer   | not null                       |
+| food_rating     | integer   | not null                       |
+| service_rating  | integer   | not null                       |
+| ambience_rating | integer   | not null                       |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 + index on `user_id, unique: true`
