@@ -12,7 +12,7 @@
   + `ReservationForm`
 + `/users/:userId`
   + `UserShow`
-+ `/users/:userId/saves
++ `/users/:userId/saves`
   + `SavesComponent`
 
 
