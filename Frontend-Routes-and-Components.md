@@ -11,9 +11,9 @@
 + `/reservation/new`
   + `ReservationForm`
 + `/users/:userId`
-  +`UserShow`
+  + `UserShow`
 + `/users/:userId/saves
-  +`SavesComponent`
+  + `SavesComponent`
 
 
 
