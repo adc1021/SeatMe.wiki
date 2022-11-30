@@ -8,12 +8,16 @@
   + `RestaurantShow`
 + `/reviews/new`
   + `ReviewForm`
++ `/reviews/:reviewId/edit`
+  + `EditReviewForm`
 + `/reservation/new`
   + `ReservationForm`
 + `/users/:userId`
-  + `UserShow`
-+ `/users/:userId/saves`
-  + `SavesComponent`
+  + `UserProfileComponent`
+    + `SavedRestaurantsIndex`
+    + `ReservationsIndex`
+
+
 
 
 
