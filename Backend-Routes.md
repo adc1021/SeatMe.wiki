@@ -23,8 +23,6 @@
 + `PATCH /api/reviews/:id` - editing/updating a review
 + `DESTROY /api/reviews/:id` - removing a review
 
-### `reservations`
-
 
 ### `saves`
 + `POST /api/saves` - save a restaurant on the user's show page
