@@ -10,9 +10,9 @@
         lastName: "Chiodi",
         email: "foodgoblin25@gmail.com",
         phoneNumber: "718-222-3675",
-        reservations: [23],
-        reviews: [12],
-        saves: [10]
+        reservations: [23, 4242, 534, 234],
+        reviews: [12, 300, 13, 33],
+        saves: [10, 123, 532, 2345]
       }
     },
     restaurants: {
@@ -23,8 +23,8 @@
         at San Sophia, Mountain Village, CO 81435",
         description: "Elegant rustic ambiance creates an unique dining experience 
         at 10,551 feet above sea level!",
-        reservations: [200],
-        reviews: [890]
+        reservations: [200, 159, 324],
+        reviews: [890, 33, 432, 643]
       }
     },
     reviews: {
@@ -43,7 +43,7 @@
       1: {
         id: 1,
         date: "21-10-2023T20:00",
-        party_size: 8,
+        partySize: 8,
         restaurantId: 25,
         userId: 1,
       }
