@@ -26,6 +26,7 @@
 | name        | string    | not null, indexed     |
 | description | text      | not null              |
 | address     | string    | not null              |
+| tables      | integer   | not null              |
 | menu        | text      | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
