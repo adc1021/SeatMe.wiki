@@ -3,6 +3,7 @@
 ## HTML
 
 + `GET /` - `StaticPagesController#root`
+## API Endpoints
 
 ### `users`
 + `GET /api/users/:id` - returns the user show page displaying user info such as saved restaurants and comments.
