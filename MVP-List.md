@@ -8,7 +8,7 @@
 + User's should be able to create an account. Sign-in as well, as sign out. 
 + Should be able to trial the app by signing in as a demo user.
 
-### 3. Reviews(2 days): 
+### 3. Reviews -> CRUD (2 days): 
 + User's should be able to create a review for each restaurant they've been to.
 + Post should be visible to all users that access that restaurants show page.
 + User should be able to change and update posts if they go back and have a different experience at that restaurant. 
