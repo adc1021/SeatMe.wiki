@@ -3,6 +3,7 @@
 ## HTML
 
 + `GET /` - `StaticPagesController#root`
+
 ## API Endpoints
 
 ### `users`
@@ -18,8 +19,8 @@
 + `GET /api/restaurant/:id` - returns specific restaurant 
 
 ### `reviews` 
-+ `GET /api/reviews` - returns all reviews associated to a user
-+ `GET /api/reviews/:id` - returns specific reviews
++ `GET /users/reviews` - returns all reviews associated to a user
++ `GET /users/reviews/:id` - returns specific reviews
 + `POST /api/reviews` - creating a new review
 + `PATCH /api/reviews/:id` - editing/updating a review
 + `DESTROY /api/reviews/:id` - removing a review
