@@ -61,8 +61,7 @@
 | `ambience_rating` | integer   | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-+ index on `user_id, unique: true`
-+ index on `restaurant_id, unique: true`
++ index on `[user_id, restaurant_id] unique: true`
 + `belongs to restaurant, user`
 
 ## `saves`
