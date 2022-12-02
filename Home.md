@@ -1,8 +1,8 @@
 Welcome to the FS_Project wiki!
 
-# Open Table Clone Proposal 
+# SeatMe Proposal 
 
-[Open Table Live]()
+[SeatMe Live]()
 
 + [MVP List](https://github.com/adc1021/FS_Project/wiki/MVP-List)
 + [Schema](https://github.com/adc1021/FS_Project/wiki/Schema)
