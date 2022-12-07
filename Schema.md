@@ -25,9 +25,13 @@
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
 | `description` | text      | not null              |
+| `cuisine`     | text      | not null              |
 | `address`     | string    | not null              |
 | `tables`      | integer   | not null              |
 | `menu`        | text      | not null              |
+| `average_rating` | integer      | not null              |
+| `price_point` | integer   | not null              |
+| `description` | text      | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 + index on `name`
@@ -41,6 +45,7 @@
 | `user_id`       | big_int   | not null, foreign key, indexed |
 | `restaurant_id` | big_int   | not null, foreign key, indexed |
 | `date`          | datetime  | not null                       |
+| `time`          | datetime  | not null                       |
 | `party_size`    | integer   | not null                       |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
