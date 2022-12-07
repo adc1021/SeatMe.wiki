@@ -31,7 +31,6 @@
 | `menu`        | text      | not null              |
 | `average_rating` | integer      | not null              |
 | `price_point` | integer   | not null              |
-| `description` | text      | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 + index on `name`
