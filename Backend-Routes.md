@@ -18,15 +18,12 @@
 + `GET /api/restaurants` - returns data of all restaurants
 + `GET /api/restaurant/:id` - returns specific restaurant 
 
-### `reviews` 
-+ `GET /users/reviews` - returns all reviews associated to a user
-+ `GET /users/reviews/:id` - returns specific reviews
-+ `POST /api/reviews` - creating a new review
-+ `PATCH /api/reviews/:id` - editing/updating a review
-+ `DESTROY /api/reviews/:id` - removing a review
+### `reservations` 
++ `GET /api/reservations` - returns all reservations
++ `GET /api/reservations/id` - returns only the one reservation
++ `POST /api/reservations` - creates new reservation 
++ `DELETE /api/reservations/:id` - destroy reservations
++ `PATCH /api/reservations/:id` - update reservations 
 
 
-### `saves`
-+ `POST /api/saves` - save a restaurant on the user's show page
-+ `DELETE /api/saves/:id` - delete a restaurant from the user's saved
 
