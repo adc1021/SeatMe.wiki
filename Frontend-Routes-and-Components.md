@@ -1,21 +1,12 @@
 + `/`
   + `Splash`
-+ `/login`
-  + `SessionForm`
-+ `/signup`
-  + `SessionForm`
 + `/restaurants/:id`
   + `RestaurantShow`
-+ `/reviews/new`
-  + `ReviewForm`
-+ `/reviews/:reviewId/edit`
-  + `EditReviewForm`
-+ `/reservation/new`
-  + `ReservationForm`
-+ `/users/:userId`
-  + `UserProfileComponent`
-    + `SavedRestaurantsIndex`
-    + `ReservationsIndex`
++ `/users/:id`
+  + `UsersShow`
++ `/reservations/:id/update`
+  + `SavedRestaurantsIndex`
+ 
 
 
 
