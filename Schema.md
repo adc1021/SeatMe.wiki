@@ -30,6 +30,7 @@
 | `tables`      | integer   | not null              |
 | `menu`        | text      | not null              |
 | `average_rating` | integer      | not null              |
+| `neighborhood` | string   | not null              |
 | `price_point` | integer   | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
